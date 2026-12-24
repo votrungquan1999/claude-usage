@@ -112,6 +112,8 @@ test("re-reads a Haiku 5.5 context past 100K tokens at the long-prompt cache pri
 test("prices every model on the published price list, each at its own rate", () => {
 	// [model, $ for one MTok in every bucket]: input + read + 1.25x + 2.0x + output
 	const expected = [
+		["claude-opus-5-6[1m]", 37.2],
+		["claude-sonnet-5-6", 18.6],
 		["claude-mythos-5-2", 74.2],
 		["claude-mythos-5-1", 92.75],
 		["claude-mythos-5", 93.5],

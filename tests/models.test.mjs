@@ -21,6 +21,8 @@ test("knows the 1M context window of Opus 5.5 and Fable 5.1, so their context us
 
 test("knows the context window of every model on the published price list", () => {
 	const expected = {
+		"claude-opus-5-6[1m]": 1_000_000,
+		"claude-sonnet-5-6": 1_000_000,
 		"claude-fable-5-2": 1_000_000,
 		"claude-sonnet-5-5": 1_000_000,
 		"claude-haiku-5-5": 1_000_000,

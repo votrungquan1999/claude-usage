@@ -8,6 +8,7 @@ import { normalizeModel } from "./models.mjs";
  */
 const PRICES = {
 	// `cacheRead` overrides CACHE_READ for a model that bills cache hits at its own multiplier.
+	"claude-opus-5-6": [{ from: "", input: 4, output: 20, cacheRead: 0.05 }],
 	"claude-opus-5-5": [{ from: "", input: 4, output: 20, cacheRead: 0.05 }],
 	"claude-opus-5": [{ from: "", input: 5, output: 25 }],
 	"claude-opus-4-8": [{ from: "", input: 5, output: 25 }],
@@ -16,6 +17,7 @@ const PRICES = {
 	"claude-opus-4-5": [{ from: "", input: 5, output: 25 }],
 	"claude-opus-4-1": [{ from: "", input: 15, output: 75 }],
 	"claude-opus-4": [{ from: "", input: 15, output: 75 }],
+	"claude-sonnet-5-6": [{ from: "", input: 2, output: 10, cacheRead: 0.05 }],
 	"claude-sonnet-5-5": [{ from: "", input: 2, output: 10, cacheRead: 0.05 }],
 	// Launched as "introductory"; the rise to $3/$15 scheduled for 2026-09-01 was cancelled.
 	"claude-sonnet-5": [{ from: "", input: 2, output: 10 }],

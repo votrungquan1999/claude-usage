@@ -1,5 +1,6 @@
 /** Tokens the model can hold, keyed by normalized model id. */
 const CONTEXT_WINDOWS = {
+	"claude-opus-5-6": 1_000_000,
 	"claude-opus-5-5": 1_000_000,
 	"claude-opus-5": 1_000_000,
 	"claude-opus-4-8": 1_000_000,
@@ -8,6 +9,7 @@ const CONTEXT_WINDOWS = {
 	"claude-opus-4-5": 200_000,
 	"claude-opus-4-1": 200_000,
 	"claude-opus-4": 200_000,
+	"claude-sonnet-5-6": 1_000_000,
 	"claude-sonnet-5-5": 1_000_000,
 	"claude-sonnet-5": 1_000_000,
 	"claude-sonnet-4-6": 1_000_000,
